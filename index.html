@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main>
+    <section class="sec-1 d-flex align-i-center gap-3r">
+      <div class="d-flex flex-column gap-1-5r">
+        <h1 class="color-blue800 big-text">Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
+        <ul class="d-flex flex-column gap-05r">
+          <li class="d-flex gap-05r">
+            <img src="assets/images/icon-list.svg" alt="">
+            <p>Product discovery and building what matters</p>
+          </li>
+
+          <li class="d-flex gap-05r">
+            <img src="assets/images/icon-list.svg" alt="">
+            <p>Measuring to ensure updates are a success</p>
+          </li>
+
+          <li class="d-flex gap-05r">
+            <img src="assets/images/icon-list.svg" alt="">
+            <p>And much more!</p>
+          </li>
+        </ul>
+
+        <form class="d-flex flex-column gap-1r">
+          <div class="d-flex flex-column gap-05r">
+            <div class="d-flex just-c-sb align-i-center">
+              <label for="email-input" class="font-w-700 font-s-14">Email address</label>
+              <span class="color-red font-w-700 font-s-14 error-message hide">Valid email required</span>
+            </div>
+            <input type="email" id="email-input" placeholder="email@company.com" class="email-input">
+          </div>
+          <button class="color-w submit-btn font-w-700">Subscribe to monthly newsletter</button>
+        </form>
+      </div>
+
+      <div>
+        <picture>
+          <source media="(max-width: 767px)" srcset="assets/images/illustration-sign-up-tablet.svg">
+          <source media="(max-width: 540px)" srcset="assets/images/illustration-sign-up-mobile.svg">
+
+          <img src="assets/images/illustration-sign-up-desktop.svg" alt="" class="main-img">
+        </picture>
+      </div>
+    </section>
+
+    <section class="success-sec d-none">
+      <div class="d-flex flex-column gap-1-5r success-sec-content">
+        <img src="assets/images/icon-success.svg" alt="" class="success-icon">
+        <h1 class="color-blue800 big-text">Thanks for subscribing!</h1>
+        <p class="color-blue800 line-height-1-4">A confirmation email has been sent to <span
+            class="email color-blue800 font-w-700"></span>. Please open it and click the button inside to confirm your
+          subscription.</p>
+        <button class="dismiss-btn color-w">Dismiss message</button>
+      </div>
+    </section>
+  </main>
+
+</body>
+
+</html>
